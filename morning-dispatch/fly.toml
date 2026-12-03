@@ -1,0 +1,25 @@
+app = "morning-dispatch"        # change to a unique name
+primary_region = "lhr"
+
+[build]
+
+[env]
+  NODE_ENV = "production"
+  DB_PATH = "/data/dispatch.db"
+  PORT = "8080"
+  BASE_URL = "https://morning-dispatch.fly.dev"   # used in email/push links
+
+[mounts]
+  source = "dispatch_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"     # the in-process 06:30 scheduler needs the machine running
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    path = "/healthz"
+    interval = "30s"
+    timeout = "5s"

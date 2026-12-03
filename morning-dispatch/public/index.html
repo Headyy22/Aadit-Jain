@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Morning Dispatch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;600;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="paper">
+  <header class="masthead">
+    <div class="mast-top">
+      <span id="issue"></span>
+      <label class="picker">Previous editions <select id="picker" aria-label="Previous editions"></select></label>
+    </div>
+    <h1>The Morning Dispatch</h1>
+    <div class="dateline"><span id="dateline"></span><span id="asof"></span></div>
+  </header>
+  <div class="ticker" id="ticker" aria-label="Market prices"></div>
+  <p id="stale" class="notice" hidden></p>
+  <main id="main"><p class="loading">Setting type…</p></main>
+  <footer class="colophon"><h3>Sources</h3><p id="sources"></p>
+    <p class="fine">Stories are written from the linked sources only. Tap any story to read more.</p></footer>
+</div>
+
+<dialog id="sheet" aria-labelledby="sheet-h">
+  <article>
+    <button class="close" id="sheet-close" aria-label="Close">×</button>
+    <p class="label" id="sheet-kicker"></p>
+    <h2 id="sheet-h"></h2>
+    <p class="dek" id="sheet-dek"></p>
+    <div id="sheet-body"></div>
+    <p class="srcs" id="sheet-src"></p>
+    <div class="actions">
+      <button id="deeper">Go deeper</button>
+      <button id="similar" class="ghost">Find more like this</button>
+    </div>
+    <div id="sheet-extra" aria-live="polite"></div>
+  </article>
+</dialog>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-03",
+  "dateline": "London, Thursday 3 December 2026",
+  "issue": "No. 1",
+  "asof": "SAMPLE EDITION: placeholder figures and stories for layout testing only",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "px": "6,000.00",
+      "chg": "+0.40%",
+      "dir": "up"
+    },
+    {
+      "name": "Nasdaq",
+      "px": "20,000.00",
+      "chg": "+0.65%",
+      "dir": "up"
+    },
+    {
+      "name": "Dow",
+      "px": "44,000.00",
+      "chg": "−0.10%",
+      "dir": "down"
+    },
+    {
+      "name": "FTSE 100",
+      "px": "8,500.00",
+      "chg": "+0.20%",
+      "dir": "up"
+    },
+    {
+      "name": "Brent",
+      "px": "70.00",
+      "chg": "−1.10%",
+      "dir": "down"
+    },
+    {
+      "name": "NVDA",
+      "px": "140.00",
+      "chg": "+1.80%",
+      "dir": "up"
+    },
+    {
+      "name": "MSFT",
+      "px": "430.00",
+      "chg": "+0.30%",
+      "dir": "up"
+    },
+    {
+      "name": "GOOGL",
+      "px": "175.00",
+      "chg": "0.00%",
+      "dir": "flat"
+    },
+    {
+      "name": "META",
+      "px": "600.00",
+      "chg": "−0.40%",
+      "dir": "down"
+    },
+    {
+      "name": "AAPL",
+      "px": "240.00",
+      "chg": "+0.50%",
+      "dir": "up"
+    },
+    {
+      "name": "AMZN",
+      "px": "220.00",
+      "chg": "+0.90%",
+      "dir": "up"
+    },
+    {
+      "name": "TSLA",
+      "px": "350.00",
+      "chg": "−2.00%",
+      "dir": "down"
+    }
+  ],
+  "sections": [
+    {
+      "id": "markets",
+      "title": "Markets",
+      "kicker": "Indices, rates and the City",
+      "lead": {
+        "h": "Sample: Equities edge higher as oil slips",
+        "dek": "Placeholder standfirst. Real editions are written from fetched sources only.",
+        "body": [
+          "This is placeholder copy used to check the layout of the lead column, including the drop cap on the first paragraph and the ruled columns beneath.",
+          "A second paragraph shows paragraph spacing. Nothing on this page is real news."
+        ],
+        "src": [
+          {
+            "n": "Example Wire",
+            "u": "https://example.com/markets-lead",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          },
+          {
+            "n": "Example Post",
+            "u": "https://example.com/markets-lead-2",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        ]
+      },
+      "stories": [
+        {
+          "h": "Sample: Small caps lag the index",
+          "s": "Placeholder brief on UK small and mid caps, written to test wrapping across three columns on desktop and one on a phone.",
+          "src": {
+            "n": "Example Wire",
+            "u": "https://example.com/m1",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Gilt yields steady before data",
+          "s": "Another placeholder brief with a source shown on every story.",
+          "src": {
+            "n": "Example Post",
+            "u": "https://example.com/m2",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Copper hits a two-month high",
+          "s": "Placeholder commodity brief.",
+          "src": {
+            "n": "Example Metals",
+            "u": "https://example.com/m3",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Sterling little changed",
+          "s": "Placeholder currency brief.",
+          "src": {
+            "n": "Example FX",
+            "u": "https://example.com/m4",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        }
+      ],
+      "more": [
+        {
+          "h": "Sample: A niche lender reports quietly",
+          "s": "Lesser-covered placeholder item.",
+          "src": {
+            "n": "Example Trade",
+            "u": "https://example.com/mm1",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Shipping rates ease on one route",
+          "s": "Lesser-covered placeholder item.",
+          "src": {
+            "n": "Example Freight",
+            "u": "https://example.com/mm2",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Investment trust discount narrows",
+          "s": "Lesser-covered placeholder item.",
+          "src": {
+            "n": "Example Trusts",
+            "u": "https://example.com/mm3",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Tech & AI firms",
+      "kicker": "Chips, models, platforms and the companies behind them",
+      "lead": {
+        "h": "Sample: Chipmaker unveils new accelerator",
+        "dek": "Placeholder standfirst for the technology lead.",
+        "body": [
+          "Placeholder paragraph one for the technology lead story, testing the drop cap and column rules.",
+          "Placeholder paragraph two. This edition is fictional."
+        ],
+        "src": [
+          {
+            "n": "Example Tech",
+            "u": "https://example.com/tech-lead",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        ]
+      },
+      "stories": [
+        {
+          "h": "Sample: Open-source model release draws interest",
+          "s": "Placeholder brief.",
+          "src": {
+            "n": "Example Tech",
+            "u": "https://example.com/t1",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Regulator opens a cloud market review",
+          "s": "Placeholder brief.",
+          "src": {
+            "n": "Example Post",
+            "u": "https://example.com/t2",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Startup raises seed funding for robotics",
+          "s": "Placeholder brief.",
+          "src": {
+            "n": "Example Wire",
+            "u": "https://example.com/t3",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        }
+      ],
+      "more": [
+        {
+          "h": "Sample: A maintainers' note on a popular library",
+          "s": "Lesser-covered placeholder item.",
+          "src": {
+            "n": "Example Dev",
+            "u": "https://example.com/tm1",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        },
+        {
+          "h": "Sample: Data-centre planning row in a county",
+          "s": "Lesser-covered placeholder item.",
+          "src": {
+            "n": "Example Local",
+            "u": "https://example.com/tm2",
+            "at": "2026-12-03T06:30:00.000Z",
+            "pub": "2026-12-03T05:10:00.000Z"
+          }
+        }
+      ]
+    }
+  ],
+  "culture": {
+    "london": [
+      {
+        "t": "Sample: Photographs from the Thames",
+        "v": "Example Gallery, Bankside",
+        "p": "Free",
+        "u": "https://example.com/l1",
+        "until": "closes 12 Dec",
+        "note": "Placeholder entry for a free show closing within two weeks.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2026-12-12"
+      },
+      {
+        "t": "Sample: Textiles of the Silk Road",
+        "v": "Example Museum, South Kensington",
+        "p": "£20",
+        "u": "https://example.com/l2",
+        "until": "closes 10 Dec",
+        "note": "Placeholder entry for a paid show closing soon.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2026-12-10"
+      },
+      {
+        "t": "Sample: Modern Sculpture Now",
+        "v": "Example Gallery, Pimlico",
+        "p": "Free",
+        "u": "https://example.com/l3",
+        "until": "to 14 Mar 2027",
+        "note": "Placeholder entry for a free show running into the spring.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2027-03-14"
+      },
+      {
+        "t": "Sample: The Art of the Poster",
+        "v": "Example Design Centre, Shoreditch",
+        "p": "£14",
+        "u": "https://example.com/l4",
+        "until": "to 28 Feb 2027",
+        "note": "Placeholder entry for a paid show.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2027-02-28"
+      },
+      {
+        "t": "Sample: Drawings from the Archive",
+        "v": "Example Library, King's Cross",
+        "p": "Free",
+        "u": "https://example.com/l5",
+        "until": "to 31 Jan 2027",
+        "note": "Placeholder entry.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2027-01-31"
+      },
+      {
+        "t": "Sample: Impressionists in the Capital",
+        "v": "Example National Collection, Trafalgar Square",
+        "p": "£22",
+        "u": "https://example.com/l6",
+        "until": "to 21 Feb 2027",
+        "note": "Placeholder entry.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2027-02-21"
+      },
+      {
+        "t": "Sample: Brutalism at Fifty",
+        "v": "Example Arts Centre, Barbican",
+        "p": "See venue",
+        "u": "https://example.com/l7",
+        "until": "to 8 Jan 2027",
+        "note": "Placeholder entry where the price was not stated in the source.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2027-01-08"
+      }
+    ],
+    "world": [
+      {
+        "t": "Sample: Biennale of Paper Art",
+        "v": "Example City, Venue One",
+        "p": "See venue",
+        "u": "https://example.com/w1",
+        "until": "to 30 Jan 2027",
+        "note": "Placeholder notable event outside London.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2027-01-30"
+      },
+      {
+        "t": "Sample: Retrospective of a Printmaker",
+        "v": "Example City, Venue Two",
+        "p": "Free",
+        "u": "https://example.com/w2",
+        "until": "closes 15 Dec",
+        "note": "Placeholder notable event outside London.",
+        "at": "2026-12-03T06:30:00.000Z",
+        "end": "2026-12-15"
+      },
+      {
+        "t": "Sample: Winter Light Festival",
+        "v": "Example Town",
+        "p": "See venue",
+        "u": "https://example.com/w3",
+        "until": "",
+        "note": "Placeholder festival entry with no end date.",
+        "at": "2026-12-03T06:30:00.000Z"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "n": "Example Wire",
+      "u": "https://example.com"
+    },
+    {
+      "n": "Example Post",
+      "u": "https://example.com"
+    },
+    {
+      "n": "Example Tech",
+      "u": "https://example.com"
+    }
+  ]
+}

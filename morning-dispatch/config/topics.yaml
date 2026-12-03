@@ -1,0 +1,68 @@
+# Edit this file to add topics, feeds or venues. No code change needed.
+schedule: "06:30"        # Europe/London
+max_age_hours: 48        # news items older than this (or undated) are rejected
+
+markets:
+  provider: yahoo        # keyless; replace fetchQuote() in src/fetchers.ts to use a paid API
+  quotes:
+    - { name: "S&P 500",    symbol: "^GSPC" }
+    - { name: "Nasdaq",     symbol: "^IXIC" }
+    - { name: "Dow",        symbol: "^DJI" }
+    - { name: "FTSE 100",   symbol: "^FTSE" }
+    - { name: "Brent",      symbol: "BZ=F" }
+    - { name: "NVDA",       symbol: "NVDA" }
+    - { name: "MSFT",       symbol: "MSFT" }
+    - { name: "GOOGL",      symbol: "GOOGL" }
+    - { name: "META",       symbol: "META" }
+    - { name: "AAPL",       symbol: "AAPL" }
+    - { name: "AMZN",       symbol: "AMZN" }
+    - { name: "TSLA",       symbol: "TSLA" }
+    - { name: "ANT",        symbol: "ANT" }    # verify these two symbols resolve on your data provider
+    - { name: "SPCX",       symbol: "SPCX" }   # quotes that fail are logged and omitted
+
+sections:
+  - id: markets
+    title: Markets
+    kicker: "Indices, rates and the City"
+    brief: "Equities, rates, currencies, commodities and company results that move markets, with attention to UK and European small and mid caps."
+    stories: 6
+    more: 8
+    feeds:
+      - { name: "BBC Business",    url: "https://feeds.bbci.co.uk/news/business/rss.xml" }
+      - { name: "Guardian Business", url: "https://www.theguardian.com/uk/business/rss" }
+      - { name: "CNBC Markets",    url: "https://www.cnbc.com/id/10000664/device/rss/rss.html" }
+      - { name: "MarketWatch",     url: "https://feeds.marketwatch.com/marketwatch/topstories/" }
+      - { name: "Investing.com",   url: "https://www.investing.com/rss/news.rss" }
+    newsapi: { q: "stock market OR FTSE OR \"central bank\" OR commodities" }
+
+  - id: tech
+    title: "Tech & AI firms"
+    kicker: "Chips, models, platforms and the companies behind them"
+    brief: "Technology and AI companies: products, funding, earnings, regulation, chips and infrastructure. Include specialist and open-source items."
+    stories: 6
+    more: 8
+    feeds:
+      - { name: "BBC Technology",  url: "https://feeds.bbci.co.uk/news/technology/rss.xml" }
+      - { name: "Ars Technica",    url: "https://feeds.arstechnica.com/arstechnica/index" }
+      - { name: "The Verge",       url: "https://www.theverge.com/rss/index.xml" }
+      - { name: "TechCrunch",      url: "https://techcrunch.com/feed/" }
+      - { name: "Hacker News",     url: "https://hnrss.org/frontpage?points=150" }
+      - { name: "Guardian Tech",   url: "https://www.theguardian.com/uk/technology/rss" }
+    newsapi: { q: "artificial intelligence OR semiconductor OR OpenAI OR Anthropic OR Nvidia" }
+
+culture:
+  max_london: 24
+  max_world: 8
+  london_sources:        # kind: rss reads items; kind: html reads the page text and links
+    - { name: "IanVisits",       url: "https://www.ianvisits.co.uk/feed/",                                kind: rss }
+    - { name: "Londonist",       url: "https://londonist.com/feed",                                       kind: rss }
+    - { name: "Time Out",        url: "https://www.timeout.com/london/art/best-art-exhibitions-in-london", kind: html }
+    - { name: "Tate",            url: "https://www.tate.org.uk/whats-on",                                 kind: html }
+    - { name: "V&A",             url: "https://www.vam.ac.uk/whatson",                                    kind: html }
+    - { name: "National Gallery", url: "https://www.nationalgallery.org.uk/whats-on",                     kind: html }
+    - { name: "Barbican",        url: "https://www.barbican.org.uk/whats-on/art-gallery",                 kind: html }
+    - { name: "Design Museum",   url: "https://designmuseum.org/exhibitions",                             kind: html }
+  world_feeds:
+    - { name: "Guardian Culture", url: "https://www.theguardian.com/culture/rss" }
+    - { name: "Artnet News",      url: "https://news.artnet.com/feed" }
+    - { name: "BBC Arts",         url: "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml" }
